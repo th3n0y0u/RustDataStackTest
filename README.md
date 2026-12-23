@@ -1,0 +1,1 @@
+Just run cargo run each time in vs code, and you should be able to save some information
