@@ -1,4 +1,4 @@
     Checking rust-practice-test v0.1.0 (C:\Users\quan2\OneDrive\Desktop\RustPracticeTest)
-error: could not compile `rust-practice-test` (bin "rust-practice-test") due to 2 previous errors
+error: could not compile `rust-practice-test` (bin "rust-practice-test" test) due to 3 previous errors; 1 warning emitted
 warning: build failed, waiting for other jobs to finish...
-error: could not compile `rust-practice-test` (bin "rust-practice-test" test) due to 2 previous errors
+error: could not compile `rust-practice-test` (bin "rust-practice-test") due to 3 previous errors; 1 warning emitted
